@@ -19,7 +19,8 @@ Pick: 5 - a body, a lie and a sandwich; no machine can claim all three.
 """
 import os
 
-TEXT = "I'm typing this one-handed because the other hand is holding a sandwich I told everyone I wasn't hungry for."
+# Pass 2: end on the lie ("didn't want") so the last word is the human tell.
+TEXT = "I'm typing this one-handed because the other hand is holding a sandwich I told everyone I didn't want."
 LIMIT = 250
 MAX_WORDS = 25
 
